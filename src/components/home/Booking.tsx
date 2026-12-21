@@ -21,7 +21,7 @@ const Booking = () => (
           </div>
           <div className="bg-white p-6 md:p-8 flex-1">
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Schreib mir einfach auf WhatsApp — ich antworte persönlich und
+              Schreib mir einfach auf WhatsApp - ich antworte persönlich und
               finde mit dir den passenden Termin.
             </p>
           </div>
@@ -45,7 +45,7 @@ const Booking = () => (
                 Direkt auf WhatsApp anfragen
               </p>
               <p className="mt-2 text-xs text-muted-foreground">
-                Schnell, unkompliziert und persönlich — Michaela antwortet direkt.
+                Schnell, unkompliziert und persönlich - Michaela antwortet direkt.
               </p>
             </div>
           </a>

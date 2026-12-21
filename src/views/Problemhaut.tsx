@@ -7,9 +7,9 @@ import g3 from "@/assets/studio.webp";
 const Problemhaut = () => (
   <TreatmentPage
     eyebrow="Problemhaut Wien"
-    title={<>Problemhaut — <span className="italic text-primary">verstanden</span> & ausgeglichen.</>}
-    subtitle="Wenn deine Haut sensibel, gerötet oder unausgeglichen ist — ich finde mit dir einen Weg, der wirklich passt."
-    intro="Problemhaut braucht Verständnis statt schneller Lösungen. Ich analysiere in Ruhe, was deine Haut belastet, und entwickle eine Behandlung, die langfristig stärkt — sanft, individuell und mit echter Begleitung."
+    title={<>Problemhaut - <span className="italic text-primary">verstanden</span> & ausgeglichen.</>}
+    subtitle="Wenn deine Haut sensibel, gerötet oder unausgeglichen ist - ich finde mit dir einen Weg, der wirklich passt."
+    intro="Problemhaut braucht Verständnis statt schneller Lösungen. Ich analysiere in Ruhe, was deine Haut belastet, und entwickle eine Behandlung, die langfristig stärkt - sanft, individuell und mit echter Begleitung."
     heroImage={hero}
     gallery={[g1, g2, g3]}
     benefits={[
@@ -22,7 +22,7 @@ const Problemhaut = () => (
     ]}
     process={[
       { t: "Beratung", d: "Persönliches Gespräch zu Beschwerden & Pflegeroutine." },
-      { t: "Analyse", d: "Fundierte Hautanalyse — Ursachenforschung statt Symptombehandlung." },
+      { t: "Analyse", d: "Fundierte Hautanalyse - Ursachenforschung statt Symptombehandlung." },
       { t: "Behandlung", d: "Schonende Reinigung & beruhigende Wirkstoffe." },
       { t: "Pflegeempfehlung", d: "Individueller Pflegeplan für zu Hause." },
     ]}
@@ -34,7 +34,7 @@ const Problemhaut = () => (
     faqs={[
   {
     q: "Was verursacht unreine Haut oder Akne?",
-    a: "Unreine Haut kann viele Ursachen haben — darunter Hormone, Stress, Ernährung, falsche Pflegeprodukte oder äußere Einflüsse wie UV-Strahlen. Mit der richtigen Pflege und professioneller Begleitung lässt sich das Hautbild oft deutlich verbessern.",
+    a: "Unreine Haut kann viele Ursachen haben - darunter Hormone, Stress, Ernährung, falsche Pflegeprodukte oder äußere Einflüsse wie UV-Strahlen. Mit der richtigen Pflege und professioneller Begleitung lässt sich das Hautbild oft deutlich verbessern.",
   },
   {
     q: "Warum ist die richtige Pflege bei Problemhaut so wichtig?",
@@ -54,11 +54,11 @@ const Problemhaut = () => (
   },
   {
     q: "Kann Stress oder Ernährung die Haut beeinflussen?",
-    a: "Ja — Stress, Schlafmangel, Ernährung und hormonelle Veränderungen können sich deutlich auf das Hautbild auswirken. Die Haut reagiert oft sensibel auf innere und äußere Belastungen.",
+    a: "Ja - Stress, Schlafmangel, Ernährung und hormonelle Veränderungen können sich deutlich auf das Hautbild auswirken. Die Haut reagiert oft sensibel auf innere und äußere Belastungen.",
   },
   {
     q: "Welche Pflegeprodukte verwendet FACE AND MORE?",
-    a: "Im Studio wird mit ASAP Skincare gearbeitet — einer professionellen Wirkstoffpflege aus Australien. Die Produkte sind vegan, frei von Mikroplastik, Mineralölen und künstlichen Duftstoffen.",
+    a: "Im Studio wird mit ASAP Skincare gearbeitet - einer professionellen Wirkstoffpflege aus Australien. Die Produkte sind vegan, frei von Mikroplastik, Mineralölen und künstlichen Duftstoffen.",
   },
   {
     q: "Wie oft sollte man das Gesicht reinigen?",

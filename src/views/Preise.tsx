@@ -97,13 +97,13 @@ const Preise = () => (
   <SiteLayout>
     <PageHero
       centered
-      eyebrow="Preise — FACE AND MORE Wien"
+      eyebrow="Preise - FACE AND MORE Wien"
       title={
         <>
           Transparente <span className="italic text-primary">Preise</span> für persönliche Hautpflege.
         </>
       }
-      intro="Meine Preise sind transparent und nachvollziehbar. Welche Behandlung wirklich zu dir passt, bespreche ich gerne mit dir in einer persönlichen Beratung — die finale Empfehlung richtet sich immer nach deinem Hautzustand und deinen Zielen."
+      intro="Meine Preise sind transparent und nachvollziehbar. Welche Behandlung wirklich zu dir passt, bespreche ich gerne mit dir in einer persönlichen Beratung - die finale Empfehlung richtet sich immer nach deinem Hautzustand und deinen Zielen."
     />
 
     <p className="container-editorial text-center text-xs text-muted-foreground/60 -mt-6 mb-2">
@@ -164,7 +164,7 @@ const Preise = () => (
           Buche deine <span className="italic text-primary">persönliche</span> Beratung.
         </h2>
         <p className="lede mt-6">
-          Gerne beantworte ich offene Fragen zu Behandlungen, Preisen und individuellen Paketen — schreib mir einfach.
+          Gerne beantworte ich offene Fragen zu Behandlungen, Preisen und individuellen Paketen - schreib mir einfach.
         </p>
         <Link
           href="/kontakt"

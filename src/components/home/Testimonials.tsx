@@ -112,7 +112,7 @@ const Testimonials = () => (
               <div className="flex items-center gap-4">
                 <Initial name={featured.name} />
                 <div>
-                  <p className="text-sm font-medium tracking-wide">— {featured.name}</p>
+                  <p className="text-sm font-medium tracking-wide">- {featured.name}</p>
                   <p className="eyebrow mt-1">Langzeit-Kundin</p>
                 </div>
               </div>
@@ -131,7 +131,7 @@ const Testimonials = () => (
             <figcaption className="mt-auto pt-8 flex items-center gap-3">
               <Initial name={reviews[0].name} />
               <div>
-                <p className="text-sm font-medium">— {reviews[0].name}</p>
+                <p className="text-sm font-medium">- {reviews[0].name}</p>
                 <p className="eyebrow mt-0.5">{reviews[0].tag}</p>
               </div>
             </figcaption>
@@ -145,7 +145,7 @@ const Testimonials = () => (
             <figcaption className="mt-auto pt-8 flex items-center gap-3">
               <Initial name={reviews[1].name} />
               <div>
-                <p className="text-sm font-medium">— {reviews[1].name}</p>
+                <p className="text-sm font-medium">- {reviews[1].name}</p>
                 <p className="eyebrow mt-0.5">{reviews[1].tag}</p>
               </div>
             </figcaption>
@@ -166,7 +166,7 @@ const Testimonials = () => (
           </blockquote>
           <figcaption className="mt-auto pt-10 flex items-center justify-between">
             <div>
-              <p className="text-sm font-medium">— {reviews[2].name}</p>
+              <p className="text-sm font-medium">- {reviews[2].name}</p>
               <p className="text-[0.7rem] uppercase tracking-[0.22em] mt-1 text-primary-foreground/70">
                 {reviews[2].tag}
               </p>
@@ -185,7 +185,7 @@ const Testimonials = () => (
             „{reviews[3].text}“
           </blockquote>
           <figcaption className="mt-auto pt-8">
-            <p className="text-sm font-medium">— {reviews[3].name}</p>
+            <p className="text-sm font-medium">- {reviews[3].name}</p>
             <p className="eyebrow mt-1">{reviews[3].tag}</p>
           </figcaption>
         </article>
@@ -198,7 +198,7 @@ const Testimonials = () => (
           <figcaption className="mt-auto pt-8 flex items-center gap-3">
             <Initial name={reviews[4].name} />
             <div>
-              <p className="text-sm font-medium">— {reviews[4].name}</p>
+              <p className="text-sm font-medium">- {reviews[4].name}</p>
               <p className="eyebrow mt-0.5">{reviews[4].tag}</p>
             </div>
           </figcaption>

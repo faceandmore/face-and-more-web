@@ -109,7 +109,7 @@ const SiteHeader = () => {
       }`}
     >
       <div className="container-editorial flex items-center justify-between h-24 md:h-32">
-        <Link href="/" className="flex items-center" aria-label="FACE AND MORE — Startseite">
+        <Link href="/" className="flex items-center" aria-label="FACE AND MORE - Startseite">
           <img src={imgSrc(logo)} alt="FACE AND MORE by Michaela Kornherr" className="h-24 md:h-28 w-auto" fetchPriority="high" />
         </Link>
 

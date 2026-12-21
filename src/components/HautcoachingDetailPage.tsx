@@ -109,7 +109,7 @@ const HautcoachingDetailPage = (p: HautcoachingDetailProps) => (
             Produkte für deine <span className="italic text-primary">Heimpflege</span>.
           </h2>
           <p className="lede mt-6">
-            Eine Auswahl an Produkten, die ich für diesen Hauttyp empfehle — abgestimmt auf deine Routine.
+            Eine Auswahl an Produkten, die ich für diesen Hauttyp empfehle - abgestimmt auf deine Routine.
           </p>
         </div>
         <ProductCarousel products={p.products} />

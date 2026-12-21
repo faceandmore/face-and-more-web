@@ -22,7 +22,7 @@ const Hero = () => (
           <span className="italic text-primary">Verständnis</span> deiner Haut.
         </h1>
         <p className="lede mt-7 max-w-xl">
-          Moderne 3D-Hautanalyse, gezielte Behandlungen und persönliche Betreuung —
+          Moderne 3D-Hautanalyse, gezielte Behandlungen und persönliche Betreuung -
           für Ergebnisse, die zu deiner Haut passen.
         </p>
       </div>

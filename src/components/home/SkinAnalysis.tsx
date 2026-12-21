@@ -43,7 +43,7 @@ const SkinAnalysis = () => (
           </h2>
           <p className="lede mt-6">
             Mit meiner modernen 3D-Hautanalyse erkenne ich Hautzustände sichtbar
-            unter der Oberfläche und erstelle eine individuelle Empfehlung —
+            unter der Oberfläche und erstelle eine individuelle Empfehlung -
             präzise, fundiert, persönlich.
           </p>
 

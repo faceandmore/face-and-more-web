@@ -63,7 +63,7 @@ const WhyUs = () => (
           <div className="overflow-hidden border border-border/50">
             <img
               src={imgSrc(michiImg)}
-              alt="Michaela Kornherr — Kosmetikerin & Gründerin von Face and More"
+              alt="Michaela Kornherr - Kosmetikerin & Gründerin von Face and More"
               loading="lazy"
               className="w-full object-cover object-top aspect-[4/4.5]"
             />

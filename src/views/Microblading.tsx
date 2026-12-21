@@ -203,7 +203,7 @@ const Microblading = () => (
             Jede Augenbraue ist einzigartig. Deshalb beginnt jede Behandlung bei mir mit einer persönlichen Beratung und einer präzisen Vorzeichnung – Form, Symmetrie und Farbwahl werden individuell auf dein Gesicht abgestimmt.
           </p>
           <p className="text-foreground/70 leading-relaxed">
-            Mir ist wichtig, dass du dich mit deiner neuen Augenbrauenform wirklich wohlfühlst — natürlich, harmonisch und passend zu deinem Gesicht. Mein Ziel sind keine künstlich wirkenden Augenbrauen, sondern Ergebnisse, die deine Ausstrahlung unterstreichen.
+            Mir ist wichtig, dass du dich mit deiner neuen Augenbrauenform wirklich wohlfühlst - natürlich, harmonisch und passend zu deinem Gesicht. Mein Ziel sind keine künstlich wirkenden Augenbrauen, sondern Ergebnisse, die deine Ausstrahlung unterstreichen.
           </p>
         </div>
       </div>

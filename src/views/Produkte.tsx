@@ -113,7 +113,7 @@ const Produkte = () => (
             <span className="italic text-primary">Verantwortungsvoll.</span>
           </h2>
           <p className="mt-5 text-foreground/70 leading-relaxed">
-            ASAP steht für moderne Hautpflege ohne unnötige Zusätze — wirksam, verträglich und mit klarer Haltung.
+            ASAP steht für moderne Hautpflege ohne unnötige Zusätze - wirksam, verträglich und mit klarer Haltung.
           </p>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-px bg-border border border-border">
@@ -196,7 +196,7 @@ const Produkte = () => (
             <span className="italic text-primary">Ergebnisse</span>.
           </h2>
           <p className="mt-6 text-foreground/70 leading-relaxed">
-            ASAP kombiniert moderne Wirkstoffkosmetik mit einer klaren Philosophie — das Ergebnis ist eine gesündere, strahlendere und sichtbar gepflegte Haut.
+            ASAP kombiniert moderne Wirkstoffkosmetik mit einer klaren Philosophie - das Ergebnis ist eine gesündere, strahlendere und sichtbar gepflegte Haut.
           </p>
         </div>
       </div>
@@ -253,7 +253,7 @@ const Produkte = () => (
             <span className="italic text-primary">vereinbaren</span>.
           </h2>
           <p className="mt-6 text-foreground/75 leading-relaxed">
-            Gemeinsam finden wir die Produkte, die wirklich zu deiner Haut passen — abgestimmt auf deine Hautanalyse und Behandlungsziele.
+            Gemeinsam finden wir die Produkte, die wirklich zu deiner Haut passen - abgestimmt auf deine Hautanalyse und Behandlungsziele.
           </p>
           <Link
             href="/kontakt"

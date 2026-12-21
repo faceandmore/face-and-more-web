@@ -37,7 +37,7 @@ const UeberMich = () => (
           <div className="aspect-[4/5] overflow-hidden shadow-soft">
             <img
               src={imgSrc(portrait)}
-              alt="Michaela Kornherr — Hautexpertin in Wien"
+              alt="Michaela Kornherr - Hautexpertin in Wien"
               loading="lazy"
               className="w-full h-full object-cover object-top"
             />
@@ -66,7 +66,7 @@ const UeberMich = () => (
             <div>
               <p className="eyebrow text-primary mb-1">Browista Meisterschaft 2025</p>
               <p className="font-serif text-base text-foreground leading-snug">
-                2. Platz — Kategorie Microblading
+                2. Platz - Kategorie Microblading
               </p>
             </div>
           </div>

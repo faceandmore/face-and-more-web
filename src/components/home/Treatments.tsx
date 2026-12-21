@@ -11,12 +11,12 @@ import facialImg from "@/assets/gesichtsbehandlung.webp";
 import pmuImg from "@/assets/treatment-pmu.webp";
 
 const treatments = [
-  { img: skinImg, title: "Hautverbesserung", desc: "Individuelle Behandlung für ein klareres, ebenmäßigeres Hautbild — abgestimmt auf deine Haut.", duration: "60 Min", price: "ab € 96", to: "/leistungen/problemhaut" },
-  { img: antiagingImg, title: "Anti Aging", desc: "Sanfte Wirkstofftherapie für straffe, vitale Haut — natürlich und altersgerecht.", duration: "60 Min", price: "ab € 120", to: "/leistungen/anti-aging" },
-  { img: fruchtImg, title: "Fruchtsäure", desc: "Erneuert die Haut und verfeinert das Hautbild sichtbar — mit dezentem Glow-Effekt.", duration: "30 Min", price: "ab € 92", to: "/leistungen/fruchtsaeure" },
-  { img: needlingImg, title: "Microneedling", desc: "Aktiviert Kollagen und Hauterneuerung — Glow, Spannkraft und Frische von innen.", duration: "60 Min", price: "ab € 136", to: "/leistungen/microneedling" },
-  { img: facialImg, title: "Klassische Behandlung", desc: "Ruhige, gründliche Pflege für jede Hautsituation — der Klassiker, neu interpretiert.", duration: "60 Min", price: "ab € 89", to: "/leistungen/gesichtsbehandlung" },
-  { img: pmuImg, title: "Microblading / PMU", desc: "Definierte, natürliche Augenbrauen mit feinster Präzision — handwerklich gestaltet.", duration: "120 Min", price: "ab € 345", to: "/leistungen/microblading" },
+  { img: skinImg, title: "Hautverbesserung", desc: "Individuelle Behandlung für ein klareres, ebenmäßigeres Hautbild - abgestimmt auf deine Haut.", duration: "60 Min", price: "ab € 96", to: "/leistungen/problemhaut" },
+  { img: antiagingImg, title: "Anti Aging", desc: "Sanfte Wirkstofftherapie für straffe, vitale Haut - natürlich und altersgerecht.", duration: "60 Min", price: "ab € 120", to: "/leistungen/anti-aging" },
+  { img: fruchtImg, title: "Fruchtsäure", desc: "Erneuert die Haut und verfeinert das Hautbild sichtbar - mit dezentem Glow-Effekt.", duration: "30 Min", price: "ab € 92", to: "/leistungen/fruchtsaeure" },
+  { img: needlingImg, title: "Microneedling", desc: "Aktiviert Kollagen und Hauterneuerung - Glow, Spannkraft und Frische von innen.", duration: "60 Min", price: "ab € 136", to: "/leistungen/microneedling" },
+  { img: facialImg, title: "Klassische Behandlung", desc: "Ruhige, gründliche Pflege für jede Hautsituation - der Klassiker, neu interpretiert.", duration: "60 Min", price: "ab € 89", to: "/leistungen/gesichtsbehandlung" },
+  { img: pmuImg, title: "Microblading / PMU", desc: "Definierte, natürliche Augenbrauen mit feinster Präzision - handwerklich gestaltet.", duration: "120 Min", price: "ab € 345", to: "/leistungen/microblading" },
 ];
 
 const TreatmentRow = ({ item, index }: { item: typeof treatments[number]; index: number }) => {
@@ -67,7 +67,7 @@ const TreatmentRow = ({ item, index }: { item: typeof treatments[number]; index:
             visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
-          <p className="eyebrow mb-5">{String(index + 1).padStart(2, "0")} — Behandlung</p>
+          <p className="eyebrow mb-5">{String(index + 1).padStart(2, "0")} - Behandlung</p>
           <h3 className="font-serif text-4xl md:text-5xl leading-[1.05] text-foreground">{item.title}</h3>
           <p className="mt-6 text-base md:text-lg text-muted-foreground leading-relaxed max-w-md">{item.desc}</p>
 

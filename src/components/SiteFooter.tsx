@@ -9,7 +9,7 @@ const SiteFooter = () => (
   <footer className="bg-secondary/60 border-t border-border mt-24">
     <div className="container-editorial py-10 grid gap-8 md:grid-cols-3">
       <div className="flex flex-col items-center text-center">
-        <Link href="/" aria-label="FACE AND MORE — Startseite" className="inline-block">
+        <Link href="/" aria-label="FACE AND MORE - Startseite" className="inline-block">
           <img src={imgSrc(logo)} alt="FACE AND MORE by Michaela Kornherr" className="h-20 md:h-24 w-auto" width={960} height={540} loading="lazy" />
         </Link>
         <p className="mt-4 max-w-sm text-sm text-muted-foreground leading-relaxed">

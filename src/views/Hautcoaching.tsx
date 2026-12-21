@@ -48,7 +48,7 @@ const Hautcoaching = () => (
             Hautcoaching für <span className="italic text-primary">Problemhaut</span>, Akne und individuelle Pflege.
           </h1>
           <p className="lede mt-6 max-w-xl">
-            Persönliche Hautberatung für Jugendliche und Erwachsene — damit du deine Haut besser verstehst und richtig pflegst.
+            Persönliche Hautberatung für Jugendliche und Erwachsene - damit du deine Haut besser verstehst und richtig pflegst.
           </p>
           <div className="mt-9 flex flex-wrap gap-4">
             <Link
@@ -64,7 +64,7 @@ const Hautcoaching = () => (
         </div>
         <div>
           <div className="aspect-[4/5] md:aspect-[5/6] overflow-hidden shadow-soft">
-            <img src={imgSrc(michaelaImg)} alt="Michaela — Hautcoach Wien" className="w-full h-full object-cover" />
+            <img src={imgSrc(michaelaImg)} alt="Michaela - Hautcoach Wien" className="w-full h-full object-cover" />
           </div>
         </div>
       </div>

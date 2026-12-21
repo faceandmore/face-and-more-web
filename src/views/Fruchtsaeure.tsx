@@ -7,9 +7,9 @@ import g3 from "@/assets/studio.webp";
 const Fruchtsaeure = () => (
   <TreatmentPage
     eyebrow="Fruchtsäurebehandlung Wien"
-    title={<>Fruchtsäure — <span className="italic text-primary">sanfte</span> Hauterneuerung.</>}
-    subtitle="Ein moderner Klassiker für ein frisches, ebenmäßiges Hautbild — gezielt, sanft und sichtbar wirksam."
-    intro="Fruchtsäure löst sanft abgestorbene Hautzellen, regt die Zellerneuerung an und sorgt für ein klareres, frischeres Hautbild. Ideal bei Pigmentflecken, Unreinheiten oder fahlem Teint — individuell auf deine Haut abgestimmt."
+    title={<>Fruchtsäure - <span className="italic text-primary">sanfte</span> Hauterneuerung.</>}
+    subtitle="Ein moderner Klassiker für ein frisches, ebenmäßiges Hautbild - gezielt, sanft und sichtbar wirksam."
+    intro="Fruchtsäure löst sanft abgestorbene Hautzellen, regt die Zellerneuerung an und sorgt für ein klareres, frischeres Hautbild. Ideal bei Pigmentflecken, Unreinheiten oder fahlem Teint - individuell auf deine Haut abgestimmt."
     heroImage={hero}
     gallery={[g1, g2, g3]}
     benefits={[
@@ -42,7 +42,7 @@ const Fruchtsaeure = () => (
   },
   {
     q: "Ist ein Fruchtsäurepeeling für jeden Hauttyp geeignet?",
-    a: "Grundsätzlich ja — bei sehr empfindlicher Haut, Couperose, Herpes oder entzündlichen Hauterkrankungen sollte jedoch vorher individuell beraten werden.",
+    a: "Grundsätzlich ja - bei sehr empfindlicher Haut, Couperose, Herpes oder entzündlichen Hauterkrankungen sollte jedoch vorher individuell beraten werden.",
   },
   {
     q: "Wie läuft die Behandlung ab?",
@@ -54,15 +54,15 @@ const Fruchtsaeure = () => (
   },
   {
     q: "Gibt es Nebenwirkungen nach einem AHA-Peeling?",
-    a: "Die Haut kann nach dem Peeling leicht gerötet, trocken oder empfindlich sein. Teilweise kann sich die Haut einige Tage leicht schälen — das gehört zum natürlichen Erneuerungsprozess.",
+    a: "Die Haut kann nach dem Peeling leicht gerötet, trocken oder empfindlich sein. Teilweise kann sich die Haut einige Tage leicht schälen - das gehört zum natürlichen Erneuerungsprozess.",
   },
   {
     q: "Hilft Fruchtsäure gegen Pigmentflecken und Aknenarben?",
-    a: "Ja — regelmäßige Fruchtsäurebehandlungen können Pigmentflecken, Aknenarben und ungleichmäßige Hautstruktur sichtbar verbessern und den Teint ebenmäßiger wirken lassen.",
+    a: "Ja - regelmäßige Fruchtsäurebehandlungen können Pigmentflecken, Aknenarben und ungleichmäßige Hautstruktur sichtbar verbessern und den Teint ebenmäßiger wirken lassen.",
   },
   {
     q: "Wie viele Behandlungen werden empfohlen?",
-    a: "Für optimale Ergebnisse wird häufig eine Kur empfohlen — meist mehrere Behandlungen im Abstand von 1 bis 2 Wochen. Die genaue Anzahl hängt vom Hautzustand und Ziel ab.",
+    a: "Für optimale Ergebnisse wird häufig eine Kur empfohlen - meist mehrere Behandlungen im Abstand von 1 bis 2 Wochen. Die genaue Anzahl hängt vom Hautzustand und Ziel ab.",
   },
 ]}
 />

@@ -16,15 +16,15 @@ import akneImg from "@/assets/treatment-akne.webp";
 import analysisImg from "@/assets/skin-analysis.jpg";
 
 const items = [
-  { img: analysisImg, title: "3D Hautanalyse", desc: "Der präzise Einstieg in eine individuell abgestimmte Hautpflege — fundiert, datenbasiert und persönlich begleitet.", price: "€ 95", duration: "45 Min", to: "/hautanalyse" },
-  { img: akneImg, title: "Akne Behandlung", desc: "Klärend, ausgleichend und langfristig wirksam — für ein ruhiges, klares Hautbild, das du wieder gerne zeigst.", price: "ab € 96", duration: "60 Min", to: "/leistungen/akne" },
+  { img: analysisImg, title: "3D Hautanalyse", desc: "Der präzise Einstieg in eine individuell abgestimmte Hautpflege - fundiert, datenbasiert und persönlich begleitet.", price: "€ 95", duration: "45 Min", to: "/hautanalyse" },
+  { img: akneImg, title: "Akne Behandlung", desc: "Klärend, ausgleichend und langfristig wirksam - für ein ruhiges, klares Hautbild, das du wieder gerne zeigst.", price: "ab € 96", duration: "60 Min", to: "/leistungen/akne" },
   { img: skinImg, title: "Problemhaut", desc: "Sanfte, individuelle Pflege für sensible, gestresste oder reaktive Haut. Mit Geduld und Expertise zurück ins Gleichgewicht.", price: "ab € 96", duration: "60 Min", to: "/leistungen/problemhaut" },
-  { img: antiagingImg, title: "Anti Aging", desc: "Sichtbar straffere, vitale Haut durch hochwirksame Wirkstofftherapien — natürlich und altersgerecht.", price: "ab € 120", duration: "60 Min", to: "/leistungen/anti-aging" },
-  { img: fruchtImg, title: "Fruchtsäure Peeling", desc: "Eine sanfte Hauterneuerung mit sichtbarem Glow-Effekt — verfeinert die Poren und ebnet das Hautbild.", price: "ab € 85", duration: "45 Min", to: "/leistungen/fruchtsaeure" },
-  { img: needlingImg, title: "Microneedling", desc: "Aktiviert Kollagen und natürliche Hauterneuerung — für mehr Spannkraft, Frische und Strahlkraft.", price: "ab € 136", duration: "60 Min", to: "/leistungen/microneedling" },
+  { img: antiagingImg, title: "Anti Aging", desc: "Sichtbar straffere, vitale Haut durch hochwirksame Wirkstofftherapien - natürlich und altersgerecht.", price: "ab € 120", duration: "60 Min", to: "/leistungen/anti-aging" },
+  { img: fruchtImg, title: "Fruchtsäure Peeling", desc: "Eine sanfte Hauterneuerung mit sichtbarem Glow-Effekt - verfeinert die Poren und ebnet das Hautbild.", price: "ab € 85", duration: "45 Min", to: "/leistungen/fruchtsaeure" },
+  { img: needlingImg, title: "Microneedling", desc: "Aktiviert Kollagen und natürliche Hauterneuerung - für mehr Spannkraft, Frische und Strahlkraft.", price: "ab € 136", duration: "60 Min", to: "/leistungen/microneedling" },
   { img: facialImg, title: "Kosmetische Gesichtsbehandlung", desc: "Eine ruhige, gründliche Pflegeroutine, die deine Haut tief reinigt, beruhigt und sichtbar zum Strahlen bringt.", price: "ab € 72", duration: "60 Min", to: "/leistungen/gesichtsbehandlung" },
-  { img: pmuImg, title: "Microblading", desc: "Definierte, natürliche Augenbrauen mit feinster Härchenzeichnung — handwerklich präzise und individuell gestaltet.", price: "ab € 345", duration: "120 Min", to: "/leistungen/microblading" },
-  { img: wimpernImg, title: "Wimpernkranzverdichtung", desc: "Ausdrucksstarke Augen mit natürlichem Permanent Make-Up — dezent, elegant und wunderbar wachfrisch.", price: "ab € 275", duration: "120 Min", to: "/leistungen/wimpernkranzverdichtung" },
+  { img: pmuImg, title: "Microblading", desc: "Definierte, natürliche Augenbrauen mit feinster Härchenzeichnung - handwerklich präzise und individuell gestaltet.", price: "ab € 345", duration: "120 Min", to: "/leistungen/microblading" },
+  { img: wimpernImg, title: "Wimpernkranzverdichtung", desc: "Ausdrucksstarke Augen mit natürlichem Permanent Make-Up - dezent, elegant und wunderbar wachfrisch.", price: "ab € 275", duration: "120 Min", to: "/leistungen/wimpernkranzverdichtung" },
 ];
 
 const TreatmentRow = ({ item, index }: { item: typeof items[number]; index: number }) => {
@@ -78,7 +78,7 @@ const TreatmentRow = ({ item, index }: { item: typeof items[number]; index: numb
             visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
-          <p className="eyebrow mb-5">{String(index + 1).padStart(2, "0")} — Behandlung</p>
+          <p className="eyebrow mb-5">{String(index + 1).padStart(2, "0")} - Behandlung</p>
           <h2 className="font-serif text-4xl md:text-5xl leading-[1.05] text-foreground">
             {item.title}
           </h2>
@@ -115,8 +115,8 @@ const Leistungen = () => (
   <SiteLayout>
     <PageHero
       eyebrow="Leistungen"
-      title={<>Behandlungen für jede Haut <span className="italic text-primary">— individuell</span> abgestimmt.</>}
-      intro="Jede Behandlung im Studio FACE AND MORE wird individuell auf dein Hautbild und deine Ziele abgestimmt — basierend auf einer fundierten Hautanalyse."
+      title={<>Behandlungen für jede Haut <span className="italic text-primary">- individuell</span> abgestimmt.</>}
+      intro="Jede Behandlung im Studio FACE AND MORE wird individuell auf dein Hautbild und deine Ziele abgestimmt - basierend auf einer fundierten Hautanalyse."
     />
     <section className="pb-24 md:pb-32">
       <div className="container-editorial">

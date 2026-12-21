@@ -69,7 +69,7 @@ const Concerns = () => (
         <p className="eyebrow mb-5">Hautanliegen</p>
         <h2 className="headline">Kommt dir das bekannt vor?</h2>
         <p className="lede mt-5">
-          Jede Haut ist anders — deshalb beginnt jede Behandlung mit einem genauen
+          Jede Haut ist anders - deshalb beginnt jede Behandlung mit einem genauen
           Verständnis deiner Haut.
         </p>
       </div>
