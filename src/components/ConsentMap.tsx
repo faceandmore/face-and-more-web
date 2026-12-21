@@ -9,19 +9,29 @@ const MAP_SRC =
 
 // Zwei-Klick-Lösung: Bis zur bewussten Zustimmung wird keine Verbindung zu Google aufgebaut.
 // Die Zustimmung gilt nur für diesen Seitenaufruf und wird nicht gespeichert.
+// "Karte ausblenden" entfernt das iframe vollständig; erneutes Laden nur per bewusstem Klick.
 const ConsentMap = () => {
   const [loaded, setLoaded] = useState(false);
 
   if (loaded) {
     return (
-      <iframe
-        title="Standort FACE AND MORE auf Google Maps"
-        src={MAP_SRC}
-        className="block h-[220px] w-full grayscale opacity-80"
-        style={{ border: 0 }}
-        allowFullScreen
-        referrerPolicy="no-referrer-when-downgrade"
-      />
+      <div>
+        <iframe
+          title="Standort FACE AND MORE auf Google Maps"
+          src={MAP_SRC}
+          className="block h-[220px] w-full grayscale opacity-80"
+          style={{ border: 0 }}
+          allowFullScreen
+          referrerPolicy="no-referrer-when-downgrade"
+        />
+        <button
+          type="button"
+          onClick={() => setLoaded(false)}
+          className="mt-1 inline-flex min-h-[44px] items-center text-xs text-muted-foreground underline underline-offset-2 transition-colors hover:text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+        >
+          Karte ausblenden
+        </button>
+      </div>
     );
   }
 
