@@ -7,9 +7,9 @@ import g3 from "@/assets/studio.webp";
 const Gesichtsbehandlung = () => (
   <TreatmentPage
     eyebrow="Kosmetische Gesichtsbehandlung Wien"
-    title={<>Gesichtsbehandlung — <span className="italic text-primary">ruhig</span>, gründlich, persönlich.</>}
-    subtitle="Jede Haut hat andere Bedürfnisse. Deshalb kombiniere ich entspannende Gesichtsbehandlungen mit persönlichem Hautcoaching und individuell abgestimmter Pflege — für ein gesundes, strahlendes Hautbild und echte Wohlfühlmomente."
-    intro="Deine Haut verändert sich ständig — durch Stress, Hormone, Jahreszeiten oder den Alltag. Deshalb arbeite ich nicht mit Standardbehandlungen, sondern stimme jede Gesichtsbehandlung individuell auf deinen Hautzustand und deine Bedürfnisse ab. Mit gezielten Wirkstoffen, entspannender Pflege und persönlichem Hautcoaching entsteht eine Behandlung, die deine Haut langfristig unterstützt."
+    title={<>Gesichtsbehandlung - <span className="italic text-primary">ruhig</span>, gründlich, persönlich.</>}
+    subtitle="Jede Haut hat andere Bedürfnisse. Deshalb kombiniere ich entspannende Gesichtsbehandlungen mit persönlichem Hautcoaching und individuell abgestimmter Pflege - für ein gesundes, strahlendes Hautbild und echte Wohlfühlmomente."
+    intro="Deine Haut verändert sich ständig - durch Stress, Hormone, Jahreszeiten oder den Alltag. Deshalb arbeite ich nicht mit Standardbehandlungen, sondern stimme jede Gesichtsbehandlung individuell auf deinen Hautzustand und deine Bedürfnisse ab. Mit gezielten Wirkstoffen, entspannender Pflege und persönlichem Hautcoaching entsteht eine Behandlung, die deine Haut langfristig unterstützt."
     heroImage={hero}
     gallery={[g1, g2, g3]}
     benefits={[

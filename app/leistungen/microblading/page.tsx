@@ -3,7 +3,7 @@ import Microblading from '@/views/Microblading'
 
 export const metadata: Metadata = {
   title: 'Microblading Wien',
-  description: 'Microblading in Wien bei FACE AND MORE — natürlich wirkende, dauerhaft schöne Augenbrauen durch präzises Pigmentierverfahren. Zertifizierte Behandlung für perfekten Augenaufschlag.',
+  description: 'Microblading in Wien bei FACE AND MORE - natürlich wirkende, dauerhaft schöne Augenbrauen durch präzises Pigmentierverfahren. Zertifizierte Behandlung für perfekten Augenaufschlag.',
   alternates: { canonical: '/leistungen/microblading' },
   openGraph: {
     title: 'Microblading Wien | FACE AND MORE',

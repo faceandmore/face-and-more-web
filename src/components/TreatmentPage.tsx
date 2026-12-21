@@ -294,7 +294,7 @@ const TreatmentPage = (p: TreatmentPageProps) => {
           <p className="eyebrow mb-5">FAQ</p>
           <h2 className="headline">Häufige <span className="italic text-primary">Fragen</span>.</h2>
           <p className="mt-6 text-foreground/75 leading-relaxed">
-            Du hast eine Frage, die hier nicht beantwortet ist? Schreib mir — ich melde mich persönlich zurück.
+            Du hast eine Frage, die hier nicht beantwortet ist? Schreib mir - ich melde mich persönlich zurück.
           </p>
           <Link href="/kontakt" className="link-underline mt-8 inline-block text-sm">
             Frage stellen →

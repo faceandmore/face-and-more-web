@@ -3,7 +3,7 @@ import ReifeHaut from '@/views/hautcoaching/ReifeHaut'
 
 export const metadata: Metadata = {
   title: 'Hautcoaching reife Haut Wien',
-  description: 'Hautcoaching für reife Haut in Wien bei FACE AND MORE — gezielte Beratung und Behandlung bei Falten, Elastizitätsverlust und den besonderen Bedürfnissen reifer Haut.',
+  description: 'Hautcoaching für reife Haut in Wien bei FACE AND MORE - gezielte Beratung und Behandlung bei Falten, Elastizitätsverlust und den besonderen Bedürfnissen reifer Haut.',
   alternates: { canonical: '/hautcoaching/reife-haut' },
   openGraph: {
     title: 'Hautcoaching reife Haut Wien | FACE AND MORE',

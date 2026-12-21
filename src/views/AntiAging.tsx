@@ -7,9 +7,9 @@ import g3 from "@/assets/studio.webp";
 const AntiAging = () => (
   <TreatmentPage
     eyebrow="Anti Aging Behandlung Wien"
-    title={<>Anti Aging — <span className="italic text-primary">vital</span> & in Würde.</>}
-    subtitle="Moderne Wirkstofftherapie und gezielte Behandlungen, die deine Haut langfristig stärken — ohne sie zu verändern."
-    intro="Mein Verständnis von Anti Aging: Deine Haut soll gesund, vital und du selbst sein dürfen — nur in der besten Version. Mit gezielten Treatments unterstütze ich die natürliche Erneuerung und mildere sichtbare Zeichen der Zeit."
+    title={<>Anti Aging - <span className="italic text-primary">vital</span> & in Würde.</>}
+    subtitle="Moderne Wirkstofftherapie und gezielte Behandlungen, die deine Haut langfristig stärken - ohne sie zu verändern."
+    intro="Mein Verständnis von Anti Aging: Deine Haut soll gesund, vital und du selbst sein dürfen - nur in der besten Version. Mit gezielten Treatments unterstütze ich die natürliche Erneuerung und mildere sichtbare Zeichen der Zeit."
     heroImage={hero}
     gallery={[g1, g2, g3]}
     benefits={[
@@ -50,7 +50,7 @@ const AntiAging = () => (
       },
       {
         q: "Sind die Behandlungen auch für empfindliche Haut geeignet?",
-        a: "Ja — jede Behandlung wird individuell an die Haut angepasst. Wirkstoffe und Intensität werden so gewählt, dass die Haut möglichst schonend behandelt wird.",
+        a: "Ja - jede Behandlung wird individuell an die Haut angepasst. Wirkstoffe und Intensität werden so gewählt, dass die Haut möglichst schonend behandelt wird.",
       },
       {
         q: "Was sollte nach der Behandlung beachtet werden?",
@@ -58,7 +58,7 @@ const AntiAging = () => (
       },
       {
         q: "Können verschiedene Behandlungen kombiniert werden?",
-        a: "Ja — Kombinationen wie Microneedling mit Wirkstoffampullen oder ergänzende Pflegebehandlungen können die Ergebnisse zusätzlich unterstützen und verstärken.",
+        a: "Ja - Kombinationen wie Microneedling mit Wirkstoffampullen oder ergänzende Pflegebehandlungen können die Ergebnisse zusätzlich unterstützen und verstärken.",
       },
     ]}
   />

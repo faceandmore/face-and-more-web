@@ -3,11 +3,11 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: 'Blog — Hautwissen & Tipps',
-  description: 'Hautwissen verständlich erklärt: Wirkstoffe, Pflegetipps aus der Praxis und persönliche Einblicke von Michaela Kornherr — für eine Hautpflege, die wirklich wirkt.',
+  title: 'Blog - Hautwissen & Tipps',
+  description: 'Hautwissen verständlich erklärt: Wirkstoffe, Pflegetipps aus der Praxis und persönliche Einblicke von Michaela Kornherr - für eine Hautpflege, die wirklich wirkt.',
   alternates: { canonical: '/blog' },
   openGraph: {
-    title: 'Blog — Hautwissen & Tipps | FACE AND MORE Wien',
+    title: 'Blog - Hautwissen & Tipps | FACE AND MORE Wien',
     description: 'Hautwissen verständlich erklärt: Wirkstoffe, Pflegetipps und persönliche Einblicke für eine Hautpflege, die wirklich wirkt.',
     url: 'https://faceandmore.at/blog',
   },
@@ -46,13 +46,13 @@ export default async function BlogPage() {
   return (
     <SiteLayout>
       <PageHero
-        eyebrow="Blog — FACE AND MORE"
+        eyebrow="Blog - FACE AND MORE"
         title={
           <>
             Hautwissen, das <span className="italic text-primary">Klarheit</span> schafft.
           </>
         }
-        intro="Persönliche Einblicke, Wirkstoffe verständlich erklärt und Tipps aus der Praxis — für eine Hautpflege, die wirklich wirkt."
+        intro="Persönliche Einblicke, Wirkstoffe verständlich erklärt und Tipps aus der Praxis - für eine Hautpflege, die wirklich wirkt."
       />
 
       <section className="py-20 md:py-28">
@@ -98,7 +98,7 @@ export default async function BlogPage() {
             Frag mich gerne <span className="italic text-primary">persönlich</span>.
           </h2>
           <p className="lede mt-6">
-            Du hast eine Frage zu deiner Haut oder zu einer Behandlung? Schreib mir — ich antworte persönlich.
+            Du hast eine Frage zu deiner Haut oder zu einer Behandlung? Schreib mir - ich antworte persönlich.
           </p>
           <Link
             href="/kontakt"

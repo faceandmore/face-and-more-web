@@ -3,7 +3,7 @@ import AllgemeineHautberatung from '@/views/hautcoaching/AllgemeineHautberatung'
 
 export const metadata: Metadata = {
   title: 'Allgemeine Hautberatung Wien',
-  description: 'Individuelle Hautberatung in Wien bei FACE AND MORE — persönliche Analyse deiner Haut, Aufbau einer passenden Pflegeroutine und Empfehlungen für langfristig gesunde Haut.',
+  description: 'Individuelle Hautberatung in Wien bei FACE AND MORE - persönliche Analyse deiner Haut, Aufbau einer passenden Pflegeroutine und Empfehlungen für langfristig gesunde Haut.',
   alternates: { canonical: '/hautcoaching/allgemeine-hautberatung' },
   openGraph: {
     title: 'Allgemeine Hautberatung Wien | FACE AND MORE',

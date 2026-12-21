@@ -16,12 +16,12 @@ const Kontakt = () => (
         <div>
           <p className="eyebrow mb-6">Kontakt & Buchung</p>
           <h1 className="display max-w-4xl">Lass uns über deine <span className="italic text-primary">Haut</span> sprechen.</h1>
-          <p className="lede mt-7 max-w-2xl">Schreib mir einfach auf WhatsApp — ich antworte persönlich und finde mit dir den passenden Termin.</p>
+          <p className="lede mt-7 max-w-2xl">Schreib mir einfach auf WhatsApp - ich antworte persönlich und finde mit dir den passenden Termin.</p>
         </div>
         <div className="overflow-hidden shadow-soft">
           <img
             src={imgSrc(michiImg)}
-            alt="Michaela Kornherr — Kosmetikerin & Gründerin von Face and More"
+            alt="Michaela Kornherr - Kosmetikerin & Gründerin von Face and More"
             className="w-full object-cover object-top aspect-[4/4.5]"
           />
         </div>
@@ -47,7 +47,7 @@ const Kontakt = () => (
               <p className="eyebrow text-primary-foreground/70 mb-1">Empfohlen</p>
               <p className="font-serif text-2xl md:text-3xl">Direkt auf WhatsApp anfragen</p>
               <p className="mt-3 text-sm text-primary-foreground/80 max-w-sm">
-                Schnell, unkompliziert und persönlich — Michaela antwortet direkt.
+                Schnell, unkompliziert und persönlich - Michaela antwortet direkt.
               </p>
             </div>
           </a>

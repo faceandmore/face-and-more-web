@@ -9,8 +9,8 @@ const Hautanalyse = () => (
   <TreatmentPage
     eyebrow="Hautanalyse Wien"
     title={<>Moderne 3D-<span className="italic text-primary">Hautanalyse</span> in Wien.</>}
-    subtitle="Der Einstieg in eine Hautpflege, die wirklich zu dir passt — fundiert, präzise und persönlich besprochen."
-    intro="Eine moderne Hautanalyse ist mehr als ein Blick auf die Hautoberfläche. Mit hochauflösender 3D-Technologie mache ich Hautzustände sichtbar, die mit dem bloßen Auge nicht erkennbar sind — und entwickle gemeinsam mit dir einen Pflegeplan, der wirklich passt."
+    subtitle="Der Einstieg in eine Hautpflege, die wirklich zu dir passt - fundiert, präzise und persönlich besprochen."
+    intro="Eine moderne Hautanalyse ist mehr als ein Blick auf die Hautoberfläche. Mit hochauflösender 3D-Technologie mache ich Hautzustände sichtbar, die mit dem bloßen Auge nicht erkennbar sind - und entwickle gemeinsam mit dir einen Pflegeplan, der wirklich passt."
     heroImage={hero}
     processImage={processImage}
     gallery={[g1, g2, g3]}
@@ -42,7 +42,7 @@ const Hautanalyse = () => (
   },
   {
     q: "Welche Hautprobleme können erkannt werden?",
-    a: "Die Analyse kann unter anderem Poren, Feuchtigkeitsmangel, Pigmentflecken, UV-Schäden, Falten, Hautstruktur, Unreinheiten und erste Anzeichen der Hautalterung sichtbar machen — auch bevor sie an der Oberfläche deutlich erkennbar sind.",
+    a: "Die Analyse kann unter anderem Poren, Feuchtigkeitsmangel, Pigmentflecken, UV-Schäden, Falten, Hautstruktur, Unreinheiten und erste Anzeichen der Hautalterung sichtbar machen - auch bevor sie an der Oberfläche deutlich erkennbar sind.",
   },
   {
     q: "Wie läuft die Hautanalyse ab?",

@@ -33,14 +33,14 @@ const Hautcoaching = () => (
         <div className="lg:col-span-7">
           <p className="eyebrow mb-5 text-primary">Hautcoaching & Pflegeberatung</p>
           <h2 className="headline">
-            Persönliche Begleitung für deine Haut —{" "}
+            Persönliche Begleitung für deine Haut -{" "}
             <span className="italic text-primary">verstehen, pflegen, verändern.</span>
           </h2>
         </div>
         <div className="lg:col-span-5">
           <p className="lede">
             Als Hautcoach unterstütze ich dich nicht nur im Studio, sondern auch bei deiner täglichen
-            Pflegeroutine zu Hause — abgestimmt auf deinen Hautzustand und deine Lebensphase.
+            Pflegeroutine zu Hause - abgestimmt auf deinen Hautzustand und deine Lebensphase.
           </p>
           <div className="mt-6 flex flex-wrap gap-4">
             <Link
