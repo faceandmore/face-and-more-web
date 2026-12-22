@@ -4,6 +4,17 @@ Next.js-Website (App Router) für FACE AND MORE (faceandmore.at), Kosmetikstudio
 
 ---
 
+## Branch-Struktur und Deployment (Stand 22.12.2026)
+
+- **Produktionsbranch:** `static-export-cloudflare` (Cloudflare Pages Projekt `faceandmore`, statischer Export)
+- **GitHub-Standardbranch:** `static-export-cloudflare` (identisch mit dem Produktionsbranch; PRs zielen standardmäßig darauf)
+- **`main` ist ein historischer, veralteter Branch** (Stand September 2026, u. a. mit einer nie veröffentlichten Hero-Verkleinerung). Nicht als Basis verwenden, nicht dorthin mergen und nicht deployen
+- **Alle künftigen Änderungen gehen vom aktuellen Produktionsstand aus:** Arbeitsbranch von `origin/static-export-cloudflare` abzweigen, per PR zurück in diesen Branch. Jeder Push bzw. Merge in `static-export-cloudflare` löst einen **Production-Build** aus und geht live (Freigabe von Jagoda erforderlich, danach Phase B aus `javera-security-check.md`). Andere Branches erzeugen nur Preview-Builds
+- **Notion-Rebuild:** Inhalte kommen zur Build-Zeit aus Notion. Ein Rebuild-Worker (`faceandmore-notion-rebuild`, Quelle auf Branch `feature/notion-rebuild-worker` unter `cloudflare/notion-rebuild/`) löst per Cron/Notion-Webhook einen Cloudflare-Pages-Deploy-Hook aus. Der Deploy-Hook muss auf den Produktionsbranch `static-export-cloudflare` zeigen, sonst entsteht nur eine Preview. Der Branchname darf deshalb nicht umbenannt oder gelöscht werden, ohne vorher Hook, Worker und Cloudflare-Produktionsbranch gemeinsam umzustellen
+- **Cloudflare-Einstellungen** (Produktionsbranch, Deploy-Hook-Ziel, älterer Worker `faceandmore-rebuild-cron`) sind nicht im Repo versioniert und gelten ohne Dashboard-Zugang als NICHT VERIFIZIERT. Änderungen daran nur mit Freigabe
+
+---
+
 # Code-Qualität & Architektur-Standards
 
 Baue dieses Next.js-Projekt mit professionellem, wartbarem Code, aber ohne unnötige Überarchitektur. Die Website ist eine überschaubare Unternehmenswebsite für ein Beauty-Studio. Verwende deshalb einfache, klare und bewährte Lösungen.
@@ -131,7 +142,7 @@ In `next.config.js` bzw. `next.config.ts` per `headers()` setzen:
 
 Nach jedem Deploy: Ergebnis mit securityheaders.com gegenchecken (Ziel: mind. Note A).
 
-Umsetzung in diesem Repo: `next.config.mjs`. Diese Website bindet extern nur ein: ein Google-Maps-Embed-iframe im Footer (`src/components/SiteFooter.tsx`, `www.google.com`) sowie Cover-/Angebotsbilder aus Notion (`lib/notion.ts`, wechselnde https-Hosts — daher `img-src` pauschal `https:`). WhatsApp- (`wa.me`) und Treatwell-Buchungslinks (`trea.tw`) sind reine `<a target="_blank">`-Links, keine Embeds, daher nicht in der CSP. Die Schriften (Cormorant Garamond, Inter) werden über `next/font/google` (`app/fonts.ts`) beim Build geladen und selbst gehostet, daher stehen `fonts.googleapis.com`/`fonts.gstatic.com` nicht mehr in der CSP. Kein Analytics/GTM/Pixel im Einsatz.
+Umsetzung in diesem Repo: `next.config.mjs`. Diese Website bindet extern nur ein: eine Google-Maps-Karte im Footer, die erst nach Klick auf „Karte laden“ als iframe von `www.google.com` eingebunden wird und per „Karte ausblenden“ wieder entfernt werden kann (Zwei-Klick-Lösung, `src/components/ConsentMap.tsx`, eingebunden in `src/components/SiteFooter.tsx`) sowie Cover-/Angebotsbilder aus Notion (`lib/notion.ts`, wechselnde https-Hosts — daher `img-src` pauschal `https:`). WhatsApp- (`wa.me`) und Treatwell-Buchungslinks (`trea.tw`) sind reine `<a target="_blank">`-Links, keine Embeds, daher nicht in der CSP. Die Schriften (Cormorant Garamond, Inter) werden über `next/font/google` (`app/fonts.ts`) beim Build geladen und selbst gehostet, daher stehen `fonts.googleapis.com`/`fonts.gstatic.com` nicht mehr in der CSP. Kein Analytics/GTM/Pixel im Einsatz.
 
 ## 2. CORS
 
