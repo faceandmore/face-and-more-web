@@ -33,6 +33,11 @@ const Datenschutz = () => (
         <Section title="Terminbuchung über externe Anbieter">
           <p>Für Terminbuchungen werden Sie auf externe Plattformen (z.B. Treatwell oder Phorest) weitergeleitet. Dabei gelten die Datenschutzbestimmungen der jeweiligen Anbieter.</p>
         </Section>
+        <Section title="Google Maps (Standortkarte)">
+          <p>Auf unserer Website können Sie sich den Standort unseres Studios auf einer Karte von Google Maps anzeigen lassen. Die Karte wird nicht automatisch geladen. Erst wenn Sie auf „Karte laden“ klicken, stellt Ihr Browser eine Verbindung zu den Servern von Google her. Dabei werden insbesondere Ihre IP-Adresse sowie Informationen zu Browser und Gerät übertragen. Google kann dabei Cookies setzen bzw. auslesen. Auf diese Verarbeitung haben wir keinen Einfluss. Wenn Sie die Karte nicht laden, findet über die Karte keine Übertragung an Google statt.</p>
+          <p>Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 165 Abs. 3 TKG 2021), die Sie durch den Klick auf „Karte laden“ erteilen. Die Einwilligung wird nicht gespeichert und gilt nur für den aktuellen Seitenaufruf. Sie können sie jederzeit widerrufen, indem Sie unter der Karte auf „Karte ausblenden“ klicken, die Seite neu laden oder verlassen. Beim Ausblenden wird die Karte vollständig von der Seite entfernt und die Verbindung zu Google Maps beendet; sie wird erst nach einem erneuten Klick auf „Karte laden“ wieder geladen. Bereits an Google übermittelte Daten können wir dadurch nicht zurückholen.</p>
+          <p>Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Google kann Daten auch an Google LLC in den USA übermitteln. Die Übermittlung stützt sich auf den Angemessenheitsbeschluss zum EU-US Data Privacy Framework bzw. ergänzend auf Standardvertragsklauseln. Weitere Informationen finden Sie in der Datenschutzerklärung von Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">https://policies.google.com/privacy</a></p>
+        </Section>
         <Section title="Cookies">
           <p>Diese Website verwendet ausschließlich technisch notwendige Cookies, um die Funktionalität zu gewährleisten.</p>
         </Section>
